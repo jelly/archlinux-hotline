@@ -1,6 +1,6 @@
 # Asterisk hotline setup
 
-## Running Asterk
+## Running Asterisk
 
 ```
 podman run -d \
