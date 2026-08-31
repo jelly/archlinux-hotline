@@ -1,0 +1,17 @@
+Welcome to the Arch Linux fuckup hotline
+
+[pause:0.5s]
+
+What emotions were going through your head upon fucking up?
+
+[pause:0.5s]
+
+Press 1 for Panic
+[pause:0.2s]
+Press 2 for Remorse
+[pause:0.2s]
+Press 3 for Amplified IRC elitism
+[pause:0.2s]
+Press 4 for nerdrage
+[pause:0.2s]
+Press 5 for Desire to install Ubuntu

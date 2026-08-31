@@ -1,0 +1,13 @@
+What have you tried so far to remedy your fuck-up?
+
+[pause:0.5s]
+
+Press 1 for pacman -Syu
+[pause:0.2s]
+Press 2 for Rebooting
+[pause:0.2s]
+Press 3 for Reinstalling Arch Linux
+[pause:0.2s]
+Press 4 for Installing Gentoo
+[pause:0.2s]
+Press 5 for Crying

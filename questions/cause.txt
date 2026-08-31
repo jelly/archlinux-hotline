@@ -1,0 +1,13 @@
+What initially caused your fuck-up to occur?
+
+[pause:0.5s]
+
+Press 1 for systemd
+[pause:0.2s]
+Press 2 for AUR
+[pause:0.2s]
+Press 3 for I installed LUKS with a detached header and my mom washed the pants with the USB stick in them
+[pause:0.2s]
+Press 4 for I tried setting up a printer and now lp0 is on fire
+[pause:0.2s]
+Press 5 for I didn't look it up on the Arch Wiki
