@@ -41,3 +41,8 @@ For now using kokoro.
 ```
 podman run -p 8880:8880 ghcr.io/remsky/kokoro-fastapi-cpu
 ```
+
+The audio samples have to be converted with ffmpeg:
+```
+ffmpeg -i sample.wav -ar 8000 -ac 1 -sample_fmt s16 sample-converted.wav
+```
